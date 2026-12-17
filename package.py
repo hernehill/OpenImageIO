@@ -19,7 +19,7 @@ requires = [
     "libpng",
     "freetype",
     # "pugixml-1.14",  # will use bundled-in pugixml
-    "tbb-2022.0",
+    "tbb-2022",
     "pybind11",
     "ffmpeg",  # ffmpeg was built statically (because of conflicts with Houdini) and OIIO is complaining
     "openexr-3.4",  # will bring imath
